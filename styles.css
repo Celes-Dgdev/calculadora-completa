@@ -1,0 +1,147 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.calculadora {
+width: 100%;
+box-sizing: border-box;
+margin: 0 10px;
+  background: #1f1f1f;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  max-width: 400px;
+ 
+}
+
+.pantalla {
+  width: 100%;
+  height: 60px;
+  font-size: 2rem;
+  text-align: right;
+  padding: 10px;
+  border-radius: 15px;
+  border: none;
+  margin-bottom: 20px;
+  background: #2b2b2b;
+  color: #fff;
+  box-shadow: inset 0 5px 10px rgba(0,0,0,0.2);
+}
+
+.botones {
+  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+
+}
+
+  .btn,
+#igual,
+#borrar,
+#retroceso,
+#porcentaje
+{
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.2s;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  background: #333;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+button:hover {
+  transform: scale(1.2);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.operador {
+  background: #ff9500;
+  color: #fff;
+
+}
+
+#igual {
+  background: #0a84ff;
+  color: white;
+}
+
+#borrar {
+  background: #ff3b30;
+  color: white;
+}
+
+#retroceso {
+  background: #444;
+  color: white;
+}
+
+#porcentaje {
+  background: #555;
+  color: white;
+}
+footer{
+    width: 100%;
+    padding: 20px;
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    font-size: 14px;
+
+    position: fixed;
+    bottom: 0;
+    left: 0;
+
+
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.3);
+
+    text-shadow:
+        0 0 5px #00ffff,
+        0 0 10px #00ffff,
+        0 0 20px #00ffff,
+        0 0 40px #00ffff;
+}
+@media (max-width: 480px) {
+
+  .calculadora {
+    width: calc(100% - 40px);
+    padding: 20px;
+  }
+
+  #pantalla {
+    font-size: 1.6rem;
+    height: 50px;
+  }
+
+  .botones {
+    gap: 8px;
+  }
+
+  .btn,
+  #igual,
+  #borrar,
+  #retroceso,
+  #porcentaje {
+    height: 50px;
+    font-size: 1rem;
+  }
+
+  .titulo {
+    font-size: 22px;
+  }
+}
